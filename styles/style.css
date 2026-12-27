@@ -4,6 +4,11 @@
 
 /* Движение воздуха и света */
 @media (prefers-reduced-motion: no-preference) {
+  .north-star {
+    transform-box: fill-box;
+    transform-origin: center;
+    animation: starlight 6s ease-in-out infinite;
+  }
   .star { animation: sparkle 4s ease-in-out infinite alternate }
   .glow { animation: breathe 3s ease-in-out infinite alternate }
   #flower-2 .glow { animation-delay: -2s }
@@ -16,3 +21,8 @@
 @keyframes sparkle { 0% { opacity: .14 } 100% { opacity: .94 } }
 @keyframes breathe { from { opacity: .32 } to { opacity: .68 } }
 @keyframes current { from { transform: translateX(-12px) } to { transform: translateX(17px) } }
+
+@keyframes starlight {
+  0%, 100% { opacity: .58; transform: rotate(0deg) scale(.93); }
+  50% { opacity: 1; transform: rotate(65deg) scale(1.48); }
+}
