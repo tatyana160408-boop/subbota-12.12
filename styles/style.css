@@ -2,7 +2,6 @@
 @import url("fonts.css");
 @import url("layout.css");
 
-/* Каждый цветок качается вокруг основания стебля */
 .flower {
   animation: sway 8s ease-in-out infinite;
 }
@@ -30,7 +29,6 @@
   40% { opacity: .35 }
 }
 
-/* Потоки воздуха */
 .wind { animation: breeze 8s ease-in-out infinite }
 .w1 { animation-delay: .8s }
 .w2 { animation-delay: .4s }
@@ -42,7 +40,6 @@
   70% { transform: translateX(-12px) }
 }
 
-/* Лепестки */
 .petal, .north-star {
   transform-box: fill-box;
   transform-origin: center;
@@ -59,7 +56,6 @@
   80% { translate: -12px 10px; rotate: -10deg }
 }
 
-/* Звёзды */
 .star { animation: sparkle 3s ease-in-out infinite alternate }
 .north-star { animation: shine 8s ease-in-out infinite }
 
@@ -73,7 +69,6 @@
   44% { transform: rotate(90deg) scale(2); opacity: 1 }
 }
 
-/* Два слоя точек падают с разной скоростью */
 .snow {
   fill: white;
   animation: fall 50s linear infinite;

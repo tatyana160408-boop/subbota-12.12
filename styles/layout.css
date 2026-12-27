@@ -2,7 +2,6 @@ body {
   background: #151448;
 }
 
-/* Компьютер: текст слева, сад справа */
 main {
   display: grid;
   grid-template-columns: 38% 62%;
@@ -60,7 +59,6 @@ main::before {
   text-shadow: 0 1px 5px #090e58;
 }
 
-/* Планшет: надписи поверх неба */
 @media (max-aspect-ratio: 11/10) {
   main {
     grid-template-columns: 100%;
@@ -91,7 +89,6 @@ main::before {
   .info { width: 32vh }
 }
 
-/* Телефон */
 @media (max-aspect-ratio: 3/5) {
   .garden {
     height: 76%;
