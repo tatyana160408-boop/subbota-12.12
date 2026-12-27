@@ -265,7 +265,31 @@ const snow = [...document.querySelectorAll('.snow')].map((dot,i) => ({
   speed: 17 + (i * 13) % 25,
   phase: i * 2.4
 }));
-let frame;
+// По светлым прожилкам пробегают блики.
+const highlights = [...document.querySelectorAll('.wind[stroke]')].map(line => {
+  const copy = line.cloneNode();
+  copy.setAttribute('pathLength', '100');
+  copy.setAttribute('stroke-dasharray', '12 110');
+  copy.setAttribute('stroke-width', '2.7');
+  copy.setAttribute('stroke-opacity', '1');
+  copy.style.opacity = 0;
+  line.after(copy);
+  return copy;
+});
+const lights = document.querySelectorAll('.glow');
+const star = document.querySelector('.north-star');
+let frame, last = 0, t = 0, gust = 0;
+// Касание запускает следующий порыв раньше.
+function breeze() {
+  if (t - gust > 4) gust = t;
+}
+document.addEventListener('pointerdown', breeze);
+document.addEventListener('keydown', e => {
+  if (e.key === 'Enter' && !e.repeat) breeze();
+});
+function pulse(x) {
+  return Math.exp(-x*x);
+}
 
 document.querySelectorAll('.star').forEach((star, i) => {
   star.style.animationDelay = -(i * 1.37 % 8) + 's';
@@ -274,16 +298,29 @@ document.querySelectorAll('.star').forEach((star, i) => {
 
 // Основание стебля неподвижно. Бутон следует за верхней точкой.
 function draw(ms) {
-  const t = ms / 1000;
+  t += last ? (ms - last) / 1000 : 0;
+  last = ms;
+  if (t - gust >= 8) gust = t;
+  const age = t - gust;
+  star.style.scale = 1 + .65 * pulse((age - 3.5) * 2);
+  highlights.forEach((line,i) => {
+    const progress = (age - [0, .9, .35, 1.65][i]) / 2.2;
+    line.style.opacity = progress > 0 && progress < 1 ? Math.sin(Math.PI * progress) : 0;
+    line.style.strokeDashoffset = 12 - progress * 112;
+  });
   // Возвращаем точку наверх за краем кадра.
   snow.forEach(({ dot, y, speed, phase }) => {
     const top = -355;
     const next = top + (y - top + t * speed) % 1395;
-    const drift = 13 * Math.sin(t * .58 + phase);
+    const drift = 13 * Math.sin(t * .58 + phase) + 32 * pulse(age - 2 - y / 1200);
     dot.setAttribute('transform', `translate(${drift} ${next - y})`);
   });
   curves.forEach(([x,y,a,b,c,d,e,f], i) => {
-    const wind = Math.sin(t * .81 - i * .73) + .28 * Math.sin(t * 1.41 + i);
+    // Волна доходит до каждого бутона с задержкой, стебель пружинит.
+    const u = age - 1.1 - i * .78;
+    const wave = pulse(u * 1.8);
+    const wind = .62 * Math.sin(t * 1.3 - i) + 2.15 * wave - .85 * pulse((u - .94) * 2);
+    lights[i].style.opacity = .44 + .13 * Math.sin(2*t - i) + .43 * wave;
     const dx = (8 + 5 * i) * wind;
     const dy = dx * .25;
     stems[i].setAttribute('d', `M${x+dx} ${y+dy} C${a+dx*.74} ${b+dy} ${c+dx*.18} ${d} ${e} ${f}`);
@@ -291,12 +328,15 @@ function draw(ms) {
   });
   petals.forEach((petal,i) => {
     const phase = t * (.45 + i * .021) + i * 2;
-    petal.style.translate = (Math.sin(phase)*24) + 'px ' + (Math.cos(phase)*18) + 'px';
+    const lift = pulse((age - 1.5 - i * .21) * .86);
+    petal.style.translate = (Math.sin(phase)*24 + 74*lift) + 'px ' + (Math.cos(phase)*18 - 68*lift) + 'px';
+    petal.style.rotate = (18 * Math.sin(phase) + 80*lift) + 'deg';
   });
   frame = requestAnimationFrame(draw);
 }
 function start() {
   cancelAnimationFrame(frame);
+  last = 0;
   if (!reduced.matches && !document.hidden) frame = requestAnimationFrame(draw);
   else if (reduced.matches) {
     snow.forEach(({dot}) => dot.removeAttribute("transform"));
@@ -305,7 +345,10 @@ function start() {
       stem.setAttribute('d', `M${x} ${y} C${rest.join(' ')}`);
       buds[i].removeAttribute('transform');
     });
-    petals.forEach(p => p.style.translate = '');
+    petals.forEach(p => { p.style.translate = ''; p.style.rotate = ''; });
+    lights.forEach(light => light.style.opacity = '');
+    highlights.forEach(line => line.style.opacity = 0);
+    star.style.scale = '';
   }
 }
 reduced.addEventListener('change',start);
