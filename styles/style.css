@@ -1,0 +1,18 @@
+@import url("reset.css");
+@import url("fonts.css");
+@import url("layout.css");
+
+/* Движение воздуха и света */
+@media (prefers-reduced-motion: no-preference) {
+  .star { animation: sparkle 4s ease-in-out infinite alternate }
+  .glow { animation: breathe 3s ease-in-out infinite alternate }
+  #flower-2 .glow { animation-delay: -2s }
+  #flower-3 .glow { animation-delay: -4s }
+  .wind { animation: current 6s ease-in-out infinite alternate }
+  .w1 { animation-delay: -3s }
+  .w2 { animation-delay: -6s }
+  .w3 { animation-delay: -9s }
+}
+@keyframes sparkle { 0% { opacity: .14 } 100% { opacity: .94 } }
+@keyframes breathe { from { opacity: .32 } to { opacity: .68 } }
+@keyframes current { from { transform: translateX(-12px) } to { transform: translateX(17px) } }
