@@ -2,24 +2,90 @@
 @import url("fonts.css");
 @import url("layout.css");
 
-/* Р”РІРёР¶РµРЅРёРµ РІРѕР·РґСѓС…Р° Рё СЃРІРµС‚Р° */
-@media (prefers-reduced-motion: no-preference) {
-  .north-star {
-    transform-box: fill-box;
-    transform-origin: center;
-    animation: starlight 6s ease-in-out infinite;
-  }
-  .star { animation: sparkle 4s ease-in-out infinite alternate }
-  .petal { transform-box: fill-box; transform-origin: center }
-  .wind { animation: current 6s ease-in-out infinite alternate }
-  .w1 { animation-delay: -3s }
-  .w2 { animation-delay: -6s }
-  .w3 { animation-delay: -9s }
+/* Каждый цветок качается вокруг основания стебля */
+.flower {
+  animation: sway 8s ease-in-out infinite;
 }
-@keyframes sparkle { 0% { opacity: .14 } 100% { opacity: .94 } }
-@keyframes current { from { transform: translateX(-12px) } to { transform: translateX(17px) } }
 
-@keyframes starlight {
-  0%, 100% { opacity: .58; transform: rotate(0deg) scale(.93); }
-  50% { opacity: 1; transform: rotate(65deg) scale(1.48); }
+#flower-1 { transform-origin: 107px 1087px }
+#flower-2 { transform-origin: 300px 1087px }
+#flower-3 { transform-origin: 512px 1087px }
+
+.glow { animation: light 8s ease-in-out infinite }
+
+#flower-2, #flower-2 .glow { animation-delay: .8s }
+#flower-3, #flower-3 .glow { animation-delay: 1.6s }
+
+@keyframes sway {
+  0%, 100% { transform: rotate(0deg) }
+  14% { transform: rotate(4deg) }
+  27% { transform: rotate(-2deg) }
+  45% { transform: rotate(1deg) }
+  75% { transform: rotate(-1deg) }
+}
+
+@keyframes light {
+  0%, 100% { opacity: .5 }
+  14% { opacity: .95 }
+  40% { opacity: .35 }
+}
+
+/* Потоки воздуха */
+.wind { animation: breeze 8s ease-in-out infinite }
+.w1 { animation-delay: .8s }
+.w2 { animation-delay: .4s }
+.w3 { animation-delay: 1.6s }
+
+@keyframes breeze {
+  0%, 100% { transform: translateX(0) }
+  25% { transform: translateX(22px) }
+  70% { transform: translateX(-12px) }
+}
+
+/* Лепестки */
+.petal, .north-star {
+  transform-box: fill-box;
+  transform-origin: center;
+}
+
+.petal { animation: fly 8s ease-in-out infinite }
+.petal:nth-child(even) { animation-delay: .9s }
+.petal:nth-child(3n) { animation-delay: 1.7s }
+
+@keyframes fly {
+  0%, 100% { translate: 0 0; rotate: 0deg }
+  23% { translate: 75px -68px; rotate: 80deg }
+  55% { translate: 28px -12px; rotate: 25deg }
+  80% { translate: -12px 10px; rotate: -10deg }
+}
+
+/* Звёзды */
+.star { animation: sparkle 3s ease-in-out infinite alternate }
+.north-star { animation: shine 8s ease-in-out infinite }
+
+@keyframes sparkle {
+  from { opacity: .2 }
+  to { opacity: 1 }
+}
+
+@keyframes shine {
+  0%, 100% { transform: rotate(0deg); opacity: .65 }
+  44% { transform: rotate(90deg) scale(2); opacity: 1 }
+}
+
+/* Два слоя точек падают с разной скоростью */
+.snow {
+  fill: white;
+  animation: fall 50s linear infinite;
+}
+
+.near { animation-duration: 32s }
+
+@keyframes fall {
+  from { transform: translateY(0) }
+  to { transform: translateY(1024px) }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { animation: none }
 }
