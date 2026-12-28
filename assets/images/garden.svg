@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="garden" viewBox="0 0 1024 720" aria-hidden="true">
+<defs>
+<linearGradient id="pink" x2=".3" y2="1">
+<stop stop-color="#fffaff"/>
+<stop offset=".43" stop-color="#ffb7dd"/>
+<stop offset="1" stop-color="#f05c9c"/>
+</linearGradient>
+<linearGradient id="blade" x2=".35" y2="1">
+<stop stop-color="#e0dcff"/>
+<stop offset=".46" stop-color="#8093ff"/>
+<stop offset="1" stop-color="#344ac7" stop-opacity="0"/>
+</linearGradient>
+<radialGradient id="halo">
+<stop stop-color="#ff9bdc" stop-opacity=".9"/>
+<stop offset="1" stop-color="#ff78cf" stop-opacity="0"/>
+</radialGradient>
+<linearGradient id="rock">
+<stop stop-color="#ffa8e1"/>
+<stop offset=".22" stop-color="#6166dd"/>
+<stop offset=".5" stop-color="#2f338e"/>
+<stop offset=".82" stop-color="#a481ef"/>
+<stop offset="1" stop-color="white"/>
+</linearGradient>
+<g id="bud">
+<circle r="135" fill="url(#halo)" class="glow"/>
+<path d="M0 -88 C-58 -56 -91 47 0 79 C91 47 58 -56 0 -88" fill="url(#pink)"/>
+<path d="M0 -88 Q-40 6 0 79 Q40 6 0 -88" fill="none" stroke="#fffaff" stroke-width="1.5" opacity=".82"/>
+</g>
+<path id="spark" d="M0 -15Q1 0 14 0Q0 1 0 15Q-1 0 -14 0Q0 -1 0 -15" fill="white"/>
+</defs>
+<style>#floating{animation:float 5s ease-in-out infinite alternate}.sway{transform-origin:0 0;animation:sway 5s infinite alternate ease-in-out}.glow{animation:pulse 4s infinite alternate}@keyframes sway{from{transform:rotate(-3deg)}to{transform:rotate(3deg)}}@keyframes pulse{from{opacity:.42}to{opacity:1}}@keyframes float{to{transform:translateY(-14px)}} .extra{display:none}@media(max-width:800px){.extra{display:block}} @media(prefers-reduced-motion:reduce){*{animation:none!important}animateMotion{display:none}}</style>
+<path d="M-140 682 q81.224 -113.681 225.622 -143.901 q-99.274 46.048 -153.792 143.901Z" fill="url(#blade)" opacity="0.87"/>
+<path d="M-95 682 q115.154 -133.876 319.873 -169.463 q-140.744 54.228 -273.097 169.463Z" fill="url(#blade)" opacity="0.492"/>
+<path d="M-50 682 q67.687 -159.219 188.019 -201.543 q-82.728 64.494 -96.514 201.543Z" fill="url(#blade)" opacity="0.58"/>
+<path d="M-5 682 q88.736 -132.27 246.489 -167.43 q-108.455 53.578 -188.091 167.43Z" fill="url(#blade)" opacity="0.672"/>
+<path d="M40 682 q55.127 -147.873 153.131 -187.181 q-67.378 59.898 -106.906 187.181Z" fill="url(#blade)" opacity="0.857"/>
+<path d="M85 682 q134.488 -122.865 373.577 -155.525 q-164.374 49.768 -314.424 155.525Z" fill="url(#blade)" opacity="0.809"/>
+<path d="M130 682 q108.948 -117.658 302.634 -148.934 q-133.159 47.659 -218.513 148.934Z" fill="url(#blade)" opacity="0.498"/>
+<path d="M175 682 q62.132 -117.884 172.588 -149.22 q-75.939 47.75 -76.371 149.22Z" fill="url(#blade)" opacity="0.615"/>
+<path d="M220 682 q127.579 -128.339 354.386 -162.454 q-155.93 51.985 -260.955 162.454Z" fill="url(#blade)" opacity="0.63"/>
+<path d="M265 682 q80.769 -148.564 224.359 -188.055 q-98.718 60.178 -178.904 188.055Z" fill="url(#blade)" opacity="0.773"/>
+<path d="M310 682 q89.532 -150.508 248.701 -190.516 q-109.429 60.965 -170.288 190.516Z" fill="url(#blade)" opacity="0.578"/>
+<path d="M355 682 q96.733 -257.249 268.703 -325.631 q-118.229 104.202 -189.038 325.631Z" fill="url(#blade)" opacity="0.584"/>
+<path d="M400 682 q66.992 -198.941 186.089 -251.824 q-81.879 80.584 -96.88 251.824Z" fill="url(#blade)" opacity="0.689"/>
+<path d="M445 682 q121.553 -113.492 337.646 -143.66 q-148.564 45.971 -243.54 143.66Z" fill="url(#blade)" opacity="0.872"/>
+<path d="M490 682 q50.966 -140.415 141.574 -177.741 q-62.292 56.877 -66.96 177.741Z" fill="url(#blade)" opacity="0.496"/>
+<path d="M535 682 q103.829 -149.612 288.413 -189.383 q-126.902 60.602 -227.855 189.383Z" fill="url(#blade)" opacity="0.639"/>
+<path d="M580 682 q88.975 -232.532 247.153 -294.344 q-108.747 94.19 -140.96 294.344Z" fill="url(#blade)" opacity="0.837"/>
+<path d="M625 682 q80.497 -194.265 223.602 -245.905 q-98.385 78.69 -171.708 245.905Z" fill="url(#blade)" opacity="0.828"/>
+<path d="M670 682 q133.65 -148.259 371.25 -187.67 q-163.35 60.054 -278.037 187.67Z" fill="url(#blade)" opacity="0.874"/>
+<path d="M715 682 q83.196 -203.94 231.099 -258.151 q-101.684 82.608 -161.259 258.151Z" fill="url(#blade)" opacity="0.851"/>
+<path d="M760 682 q50.661 -234.276 140.726 -296.552 q-61.919 94.897 -82.588 296.552Z" fill="url(#blade)" opacity="0.507"/>
+<path d="M805 682 q95.363 -171.869 264.897 -217.555 q-116.555 69.618 -197.4 217.555Z" fill="url(#blade)" opacity="0.86"/>
+<path d="M850 682 q83.382 -222.143 231.615 -281.194 q-101.911 89.982 -141.692 281.194Z" fill="url(#blade)" opacity="0.807"/>
+<path d="M895 682 q112.296 -176.314 311.935 -223.182 q-137.251 71.418 -260.401 223.182Z" fill="url(#blade)" opacity="0.722"/>
+<g transform="translate(-18 710) rotate(24)">
+<g class="sway" style="animation-delay:-1.927s">
+<path d="M0 0 Q-12 -120 0 -158.63" stroke-linecap="round" stroke="#ffebff" stroke-width="4.09" fill="none"/>
+<use href="#bud" transform="translate(0 -240) scale(1.03)"/>
+</g>
+</g>
+<g transform="translate(183 668) rotate(24)">
+<g class="sway" style="animation-delay:-4.4s">
+<path d="M0 0 Q-12 -106 0 -184.35" stroke-linecap="round" stroke="#ffebff" stroke-width="2.05" fill="none"/>
+<use href="#bud" transform="translate(0 -212) scale(0.35)"/>
+</g>
+</g>
+<g transform="translate(328 687) rotate(29)">
+<g class="sway" style="animation-delay:-4.896s">
+<path d="M0 0 Q-12 -180 0 -320.5" stroke-linecap="round" stroke="#ffebff" stroke-width="2.5" fill="none"/>
+<use href="#bud" transform="translate(0 -360) scale(0.5)"/>
+</g>
+</g>
+<g transform="translate(516 702) rotate(31)">
+<g class="sway" style="animation-delay:-4.178s">
+<path d="M0 0 Q-12 -224.5 0 -380.27" stroke-linecap="round" stroke="#ffebff" stroke-width="3.61" fill="none"/>
+<use href="#bud" transform="translate(0 -449) scale(0.87)"/>
+</g>
+</g>
+<g transform="translate(716 695) rotate(23)">
+<g class="sway" style="animation-delay:-3.116s">
+<path d="M0 0 Q-12 -232.5 0 -389.16" stroke-linecap="round" stroke="#ffebff" stroke-width="3.88" fill="none"/>
+<use href="#bud" transform="translate(0 -465) scale(0.96)"/>
+</g>
+</g>
+<g transform="translate(853 702) rotate(24)">
+<g class="sway" style="animation-delay:-0.306s">
+<path d="M0 0 Q-12 -177 0 -330.3" stroke-linecap="round" stroke="#ffebff" stroke-width="1.9" fill="none"/>
+<use href="#bud" transform="translate(0 -354) scale(0.3)"/>
+</g>
+</g>
+<path d="M-110 726 q88.911 -168.31 246.974 -213.051 q-108.668 68.176 -192.974 213.051Z" fill="url(#blade)" opacity="0.905"/>
+<path d="M-26 726 q82.141 -169.217 228.169 -214.199 q-100.394 68.544 -174.169 214.199Z" fill="url(#blade)" opacity="0.599"/>
+<path d="M58 726 q72.583 -97.68 201.621 -123.646 q-88.713 39.567 -147.621 123.646Z" fill="url(#blade)" opacity="0.573"/>
+<path d="M142 726 q60.118 -169.344 166.995 -214.359 q-73.478 68.595 -112.995 214.359Z" fill="url(#blade)" opacity="0.684"/>
+<path d="M226 726 q103.657 -105.927 287.936 -134.085 q-126.692 42.907 -233.936 134.085Z" fill="url(#blade)" opacity="0.807"/>
+<path d="M310 726 q105.702 -167.958 293.617 -212.605 q-129.191 68.034 -239.617 212.605Z" fill="url(#blade)" opacity="0.619"/>
+<path d="M394 726 q108.758 -113.74 302.106 -143.975 q-132.927 46.072 -248.106 143.975Z" fill="url(#blade)" opacity="0.77"/>
+<path d="M478 726 q120.929 -102.527 335.915 -129.782 q-147.803 41.53 -281.915 129.782Z" fill="url(#blade)" opacity="0.565"/>
+<path d="M562 726 q104.271 -158.764 289.642 -200.968 q-127.443 64.31 -235.642 200.968Z" fill="url(#blade)" opacity="0.571"/>
+<path d="M646 726 q104.181 -150.773 289.391 -190.852 q-127.332 61.073 -235.391 190.852Z" fill="url(#blade)" opacity="0.732"/>
+<path d="M730 726 q92.57 -134.232 257.14 -169.914 q-113.142 54.373 -203.14 169.914Z" fill="url(#blade)" opacity="0.938"/>
+<path d="M814 726 q95.49 -134.76 265.249 -170.582 q-116.71 54.586 -211.249 170.582Z" fill="url(#blade)" opacity="0.811"/>
+<path d="M898 726 q78.026 -98.573 216.739 -124.776 q-95.365 39.928 -162.739 124.776Z" fill="url(#blade)" opacity="0.944"/>
+<path d="M982 726 q64.641 -131.277 179.559 -166.174 q-79.006 53.176 -125.559 166.174Z" fill="url(#blade)" opacity="0.451"/>
+<g class="extra">
+<g transform="translate(315 700) rotate(13)">
+<g class="sway" style="animation-delay:-0.233s">
+<path d="M0 0 Q-12 -130 0 -224.45" stroke-linecap="round" stroke="#ffebff" stroke-width="2.35" fill="none"/>
+<use href="#bud" transform="translate(0 -260) scale(0.45)"/>
+</g>
+</g>
+</g>
+</svg>

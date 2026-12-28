@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="edge" viewBox="0 0 1024 250" aria-hidden="true">
+<defs>
+<linearGradient id="pink" x2=".3" y2="1">
+<stop stop-color="#fffaff"/>
+<stop offset=".43" stop-color="#ffb7dd"/>
+<stop offset="1" stop-color="#f05c9c"/>
+</linearGradient>
+<linearGradient id="blade" x2=".35" y2="1">
+<stop stop-color="#e0dcff"/>
+<stop offset=".46" stop-color="#8093ff"/>
+<stop offset="1" stop-color="#344ac7" stop-opacity="0"/>
+</linearGradient>
+<radialGradient id="halo">
+<stop stop-color="#ff9bdc" stop-opacity=".9"/>
+<stop offset="1" stop-color="#ff78cf" stop-opacity="0"/>
+</radialGradient>
+<linearGradient id="rock">
+<stop stop-color="#ffa8e1"/>
+<stop offset=".22" stop-color="#6166dd"/>
+<stop offset=".5" stop-color="#2f338e"/>
+<stop offset=".82" stop-color="#a481ef"/>
+<stop offset="1" stop-color="white"/>
+</linearGradient>
+<g id="bud">
+<circle r="135" fill="url(#halo)" class="glow"/>
+<path d="M0 -88 C-58 -56 -91 47 0 79 C91 47 58 -56 0 -88" fill="url(#pink)"/>
+<path d="M0 -88 Q-40 6 0 79 Q40 6 0 -88" fill="none" stroke="#fffaff" stroke-width="1.5" opacity=".82"/>
+</g>
+<path id="spark" d="M0 -15Q1 0 14 0Q0 1 0 15Q-1 0 -14 0Q0 -1 0 -15" fill="white"/>
+</defs>
+<style>#floating{animation:float 5s ease-in-out infinite alternate}.sway{transform-origin:0 0;animation:sway 5s infinite alternate ease-in-out}.glow{animation:pulse 4s infinite alternate}@keyframes sway{from{transform:rotate(-3deg)}to{transform:rotate(3deg)}}@keyframes pulse{from{opacity:.42}to{opacity:1}}@keyframes float{to{transform:translateY(-14px)}} .extra{display:none}@media(max-width:800px){.extra{display:block}} @media(prefers-reduced-motion:reduce){*{animation:none!important}animateMotion{display:none}}</style>
+<path d="M893.895 290 q-60.02 -84.277 -166.722 -106.68 q73.357 34.138 120.722 106.68Z" fill="url(#blade)" opacity="0.911"/>
+<path d="M97.234 290 q55.212 -99.372 153.366 -125.787 q-67.481 40.252 -107.366 125.787Z" fill="url(#blade)" opacity="0.69"/>
+<path d="M1091.51 290 q-73.823 -162.637 -205.063 -205.87 q90.228 65.878 159.063 205.87Z" fill="url(#blade)" opacity="0.471"/>
+<path d="M21.862 290 q37.784 -162.069 104.955 -205.15 q-46.18 65.648 -58.955 205.15Z" fill="url(#blade)" opacity="0.491"/>
+<path d="M886.348 290 q-60.518 -176.795 -168.105 -223.791 q73.966 71.613 122.105 223.791Z" fill="url(#blade)" opacity="0.909"/>
+<path d="M-23.555 290 q25.199 -54.436 69.996 -68.906 q-30.798 22.05 -23.996 68.906Z" fill="url(#blade)" opacity="0.45"/>
+<path d="M1116.899 290 q-74.64 -119.442 -207.333 -151.193 q91.226 48.382 161.333 151.193Z" fill="url(#blade)" opacity="0.49"/>
+<path d="M-119.581 290 q29.171 -66.883 81.031 -84.662 q-35.653 27.092 -35.031 84.662Z" fill="url(#blade)" opacity="0.559"/>
+<path d="M1091.663 290 q-57.886 -175.63 -160.795 -222.317 q70.75 71.141 114.795 222.317Z" fill="url(#blade)" opacity="0.664"/>
+<path d="M-112.401 290 q27.712 -137.522 76.976 -174.078 q-33.87 55.705 -30.976 174.078Z" fill="url(#blade)" opacity="0.728"/>
+<path d="M1075.313 290 q-13.339 -117.119 -37.054 -148.252 q16.304 47.441 -8.946 148.252Z" fill="url(#blade)" opacity="0.903"/>
+<path d="M-113.418 290 q25.367 -122.37 70.465 -154.898 q-31.005 49.568 -24.465 154.898Z" fill="url(#blade)" opacity="0.851"/>
+<path d="M1018.702 290 q-19.37 -79.325 -53.806 -100.412 q23.674 32.132 7.806 100.412Z" fill="url(#blade)" opacity="0.884"/>
+<path d="M-12.452 290 q62.201 -79.879 172.781 -101.113 q-76.024 32.356 -126.781 101.113Z" fill="url(#blade)" opacity="0.456"/>
+<path d="M966.781 290 q-60.377 -147.931 -167.715 -187.255 q73.794 59.922 121.715 187.255Z" fill="url(#blade)" opacity="0.839"/>
+<path d="M41.343 290 q63.362 -92.58 176.006 -117.19 q-77.443 37.501 -130.006 117.19Z" fill="url(#blade)" opacity="0.643"/>
+<path d="M1119.726 290 q-20.714 -64.025 -57.54 -81.044 q25.318 25.934 11.54 81.044Z" fill="url(#blade)" opacity="0.578"/>
+<path d="M55.151 290 q52.945 -96.471 147.068 -122.115 q-64.71 39.077 -101.068 122.115Z" fill="url(#blade)" opacity="0.5"/>
+<path d="M954.407 290 q-43.947 -52.116 -122.075 -65.97 q53.713 21.11 76.075 65.97Z" fill="url(#blade)" opacity="0.568"/>
+<path d="M65.724 290 q25.169 -105.817 69.914 -133.946 q-30.762 42.863 -23.914 133.946Z" fill="url(#blade)" opacity="0.786"/>
+<path d="M1029.721 290 q-62.522 -115.851 -173.672 -146.647 q76.415 46.927 127.672 146.647Z" fill="url(#blade)" opacity="0.6"/>
+<path d="M-76.275 290 q61.943 -173.764 172.065 -219.955 q-75.709 70.386 -126.065 219.955Z" fill="url(#blade)" opacity="0.529"/>
+<path d="M1114.405 290 q-50.011 -61.993 -138.918 -78.472 q61.124 25.111 92.918 78.472Z" fill="url(#blade)" opacity="0.934"/>
+<path d="M64.955 290 q11.721 -138.507 32.558 -175.326 q-14.325 56.104 13.442 175.326Z" fill="url(#blade)" opacity="0.634"/>
+</svg>

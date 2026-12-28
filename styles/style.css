@@ -1,86 +1,377 @@
-@import url("reset.css");
 @import url("fonts.css");
-@import url("layout.css");
-
-.flower {
-  animation: sway 8s ease-in-out infinite;
+* {
+    box-sizing:border-box;
+    margin:0
 }
-
-#flower-1 { transform-origin: 107px 1087px }
-#flower-2 { transform-origin: 300px 1087px }
-#flower-3 { transform-origin: 512px 1087px }
-
-.glow { animation: light 8s ease-in-out infinite }
-
-#flower-2, #flower-2 .glow { animation-delay: .8s }
-#flower-3, #flower-3 .glow { animation-delay: 1.6s }
-
-@keyframes sway {
-  0%, 100% { transform: rotate(0deg) }
-  14% { transform: rotate(4deg) }
-  27% { transform: rotate(-2deg) }
-  45% { transform: rotate(1deg) }
-  75% { transform: rotate(-1deg) }
+html {
+    background:#101151;
+    color:#fffaff;
+    scroll-behavior:smooth
 }
-
-@keyframes light {
-  0%, 100% { opacity: .5 }
-  14% { opacity: .95 }
-  40% { opacity: .35 }
+body {
+    font:2.25vw "Poiret One",sans-serif
 }
-
-.wind { animation: breeze 8s ease-in-out infinite }
-.w1 { animation-delay: .8s }
-.w2 { animation-delay: .4s }
-.w3 { animation-delay: 1.6s }
-
-@keyframes breeze {
-  0%, 100% { transform: translateX(0) }
-  25% { transform: translateX(22px) }
-  70% { transform: translateX(-12px) }
+header {
+    overflow:hidden;
+    background:#ffc2eb;
+    color:#201253;
+    font:2vw/1.85 "Roboto Condensed"
 }
-
-.petal, .north-star {
-  transform-box: fill-box;
-  transform-origin: center;
+.ticker {
+    display:flex;
+    width:max-content;
+    animation:run 34s linear infinite;
+    white-space:nowrap
 }
-
-.petal { animation: fly 8s ease-in-out infinite }
-.petal:nth-child(even) { animation-delay: .9s }
-.petal:nth-child(3n) { animation-delay: 1.7s }
-
-@keyframes fly {
-  0%, 100% { translate: 0 0; rotate: 0deg }
-  23% { translate: 75px -68px; rotate: 80deg }
-  55% { translate: 28px -12px; rotate: 25deg }
-  80% { translate: -12px 10px; rotate: -10deg }
+.ticker span {
+    padding-left:2.6vw
 }
-
-.star { animation: sparkle 3s ease-in-out infinite alternate }
-.north-star { animation: shine 8s ease-in-out infinite }
-
-@keyframes sparkle {
-  from { opacity: .2 }
-  to { opacity: 1 }
+.ticker span:after {
+    content:"✦";
+    margin-left:2.6vw
 }
-
-@keyframes shine {
-  0%, 100% { transform: rotate(0deg); opacity: .65 }
-  44% { transform: rotate(90deg) scale(2); opacity: 1 }
+@keyframes run {
+    to {
+        transform:translateX(-50%)
+    }
 }
-
-.snow {
-  fill: white;
-  animation: fall 50s linear infinite;
+main {
+    display:grid;
+    position:relative;
+    overflow:hidden;
+    background:radial-gradient(ellipse 56% 28% at 93% 23%,#3949cd88,transparent),radial-gradient(ellipse 60% 14% at 76% 55%,#ffe3f6,transparent),linear-gradient(#0c104c,#17186c 19%,#3449c4 33%,#958fef 43%,#f1c6fa 55%,#edbcec 61%,#4043ad 72%,#0e145a)
 }
-
-.near { animation-duration: 32s }
-
-@keyframes fall {
-  from { transform: translateY(0) }
-  to { transform: translateY(1024px) }
+section {
+    position:relative
 }
+.garden,.island,.edge,.stream,.crescent,#stars {
+    position:absolute;
+    pointer-events:none;
+    overflow:visible
+}
+#stars {
+    inset:0
+}
+.hero {
+    display:grid;
+    grid-template-rows:52% 48%;
+    height:64vw
+}
+.garden {
+    left:0;
+    bottom:-9vw;
+    width:100%;
+    mask-image:linear-gradient(black 66%,transparent 99%)
+}
+.crescent {
+    width:18%;
+    right:5%;
+    top:3%;
+    filter:drop-shadow(0 0 1.2vw #ffd8fc)
+}
+h1,h2 {
+    font-weight:400
+}
+h1 {
+    z-index:1;
+    margin:4.48vw 0 0 5%;
+    font-size:11.4vw;
+    line-height:1.18
+}
+h1 span {
+    display:block;
+    white-space:nowrap
+}
+h1 span+span {
+    margin-left:9vw;
+    font-size:1.17em
+}
+h1 b {
+    display:inline-block;
+    font-weight:400;
+    transition:transform .28s,color .28s,text-shadow .28s
+}
+h1 b:first-child {
+    font:1.26em/.6 "Great Vibes";
+    margin-right:.035em
+}
+h1 b:hover,h1 b:active {
+    transform:scale(1.14);
+    color:#ffdaef;
+    text-shadow:0 0 2vw #ff76be
+}
+.event {
+    z-index:1;
+    margin-left:5%;
+    line-height:1.3;
+    font-size:2.4vw
+}
+.wind {
+    display:flex;
+    justify-content:flex-end;
+    align-items:flex-start;
+    height:39vw;
+    color:#24104e
+}
+.stream {
+    left:0;
+    width:100%;
+    height:145%;
+    top:-25%
+}
+.caption {
+    z-index:1;
+    margin:8.19vw 6% 0 0;
+    text-align:right
+}
+.wind h2 {
+    font:14vw/1.1 "Great Vibes"
+}
+.wind p {
+    font-size:2.65vw
+}
+.island {
+    width:34%;
+    left:1%;
+    top:0;
+    filter:drop-shadow(0 1vw 2vw #6648ba55)
+}
+.phases {
+    text-align:center;
+    height:43vw;
+    padding-top:4vw
+}
+.phases h2 {
+    font-size:6.3vw;
+    font-variant:small-caps;
+    margin-bottom:.6vw
+}
+.row {
+    display:flex;
+    justify-content:space-between;
+    margin:3.8vw auto;
+    width:85%
+}
+.top {
+    color:inherit;
+    cursor:pointer;
+    background:none;
+    border:none;
+    padding:0
+}
+.top:focus-visible {
+    outline:2px solid #ffc3eb;
+    outline-offset:4px
+}
+.row label {
+    width:10%;
+    aspect-ratio:1;
+    cursor:pointer
+}
+.row img {
+    width:100%;
+    transition:.4s;
+    filter:drop-shadow(0 0 1vw #edbdff)
+}
+.row label:hover img,.row input:checked + img,.row input:focus-visible + img {
+    transform:scale(1.16);
+    filter:drop-shadow(0 0 1.5vw #ffa6ef)
+}
+.date {
+    font-size:4.8vw;
+    font-variant:small-caps
+}
+.top {
+    font-size:3vw;
+    position:relative;
+    z-index:1
+}
+.top:before,.top:after {
+    content:"";
+    display:inline-block;
+    width:6vw;
+    height:1px;
+    background:linear-gradient(90deg,transparent,white);
+    vertical-align:middle;
+    margin:0 1vw
+}
+.top:after {
+    transform:rotate(180deg)
+}
+.edge {
+    bottom:0;
+    left:0;
+    width:100%
+}
+@media(max-aspect-ratio: 11/10) {
+    header {
+        font-size:3.8vw
+    }
+    .hero {
+        grid-template-rows:39% 61%;
+        height:153vw
+    }
+    .garden {
+        width:159%;
+        left:-55%;
+        bottom:-8vw
+    }
+    h1 {
+        font-size:16vw;
+        margin-top:15.3vw
+    }
+    .event {
+        font-size:4.4vw
+    }
+    .crescent {
+        width:22%;
+        right:2%;
+        top:0
+    }
+    .wind {
+        height:102vw
+    }
+    .island {
+        width:58%;
+        left:18%;
+        top:35%
+    }
+    .caption {
+        margin:0 8% 0 0
+    }
+    .wind h2 {
+        font-size:21vw
+    }
+    .wind p,.phases p {
+        font-size:4.4vw
+    }
+    .phases {
+        height:83vw;
+        padding-top:10vw
+    }
+    .phases h2 {
+        font-size:11vw
+    }
+    .row {
+        width:96%;
+        margin:9vw auto
+    }
+    .row label {
+        width:12.5%
+    }
+    .date {
+        font-size:8vw
+    }
+    .top {
+        font-size:6vw
+    }
+}
+@media(min-aspect-ratio:111/100) {
+    .crescent {
+        right:12%;
+        width:16%;
+        top:5%
+    }
 
-@media (prefers-reduced-motion: reduce) {
-  * { animation: none }
+    .edge {
+        bottom:-2vw
+    }
+}
+@media(max-aspect-ratio:11/10) {
+    .crescent {
+        top:2%;
+        right:1%;
+        width:16%
+    }
+    .stream {
+        height:75%;
+        top:21%
+    }
+
+    .wind p {
+        font-size:4.9vw
+    }
+}
+#stars,#stars::after {
+    background:url("../assets/images/snow1.svg");
+    animation:snow 42s linear infinite
+}
+#stars::after {
+    content:"";
+    position:absolute;
+    inset:0;
+    background-image:url("../assets/images/snow2.svg");
+    animation-duration:63s
+}
+@keyframes snow {
+    to {
+        background-position:0 650px
+    }
+}
+.wind h2 {
+    transition:transform .32s ease,text-shadow .32s ease;
+    transform-origin:65% center
+}
+.wind h2:hover,.wind h2:active {
+    transform:scale(1.12);
+    text-shadow:0 0 16px white
+}
+.top {
+    text-decoration:none
+}
+.phases {
+    position:relative
+}
+.row input {
+    position:absolute;
+    opacity:0;
+    width:1px;
+    height:1px
+}
+.row span {
+    display:none;
+    position:absolute;
+    left:0;
+    right:0;
+    top:12.15vw;
+    pointer-events:none
+}
+.row input:checked ~ span,.row label:hover span {
+    display:block
+}
+.phases:has(input:checked) #note,.phases:has(label:hover) #note {
+    visibility:hidden
+}
+.row:has(label:hover) label:not(:hover) span {
+    display:none
+}
+@media(max-aspect-ratio:11/10) {
+    .row span {
+        top:23.8vw;
+        font-size:4.4vw
+    }
+}
+@supports (animation-timeline:view()) {
+    .island {
+        animation:rise linear both;
+        animation-timeline:view();
+        animation-range:entry 0% entry 65%
+    }
+    @keyframes rise {
+        from {
+            opacity:0;
+            transform:translateY(5vw)
+        }
+        to {
+            opacity:1;
+            transform:none
+        }
+    }
+}
+@media(prefers-reduced-motion:reduce) {
+    *,*::after {
+        animation:none!important;
+        transition:none!important;
+        scroll-behavior:auto!important
+    }
 }

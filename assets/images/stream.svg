@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="stream" viewBox="0 0 1024 600" preserveAspectRatio="none" aria-hidden="true">
+<defs>
+<linearGradient id="pink" x2=".3" y2="1">
+<stop stop-color="#fffaff"/>
+<stop offset=".43" stop-color="#ffb7dd"/>
+<stop offset="1" stop-color="#f05c9c"/>
+</linearGradient>
+<linearGradient id="blade" x2=".35" y2="1">
+<stop stop-color="#e0dcff"/>
+<stop offset=".46" stop-color="#8093ff"/>
+<stop offset="1" stop-color="#344ac7" stop-opacity="0"/>
+</linearGradient>
+<radialGradient id="halo">
+<stop stop-color="#ff9bdc" stop-opacity=".9"/>
+<stop offset="1" stop-color="#ff78cf" stop-opacity="0"/>
+</radialGradient>
+<linearGradient id="rock">
+<stop stop-color="#ffa8e1"/>
+<stop offset=".22" stop-color="#6166dd"/>
+<stop offset=".5" stop-color="#2f338e"/>
+<stop offset=".82" stop-color="#a481ef"/>
+<stop offset="1" stop-color="white"/>
+</linearGradient>
+<g id="bud">
+<circle r="135" fill="url(#halo)" class="glow"/>
+<path d="M0 -88 C-58 -56 -91 47 0 79 C91 47 58 -56 0 -88" fill="url(#pink)"/>
+<path d="M0 -88 Q-40 6 0 79 Q40 6 0 -88" fill="none" stroke="#fffaff" stroke-width="1.5" opacity=".82"/>
+</g>
+<path id="spark" d="M0 -15Q1 0 14 0Q0 1 0 15Q-1 0 -14 0Q0 -1 0 -15" fill="white"/>
+</defs>
+<style>#floating{animation:float 5s ease-in-out infinite alternate}.sway{transform-origin:0 0;animation:sway 5s infinite alternate ease-in-out}.glow{animation:pulse 4s infinite alternate}@keyframes sway{from{transform:rotate(-3deg)}to{transform:rotate(3deg)}}@keyframes pulse{from{opacity:.42}to{opacity:1}}@keyframes float{to{transform:translateY(-14px)}} .extra{display:none}@media(max-width:800px){.extra{display:block}} @media(prefers-reduced-motion:reduce){*{animation:none!important}animateMotion{display:none}}</style>
+<path d="M-35 535 C250 310 610 476 1030 408 C1580 25 -1150 210 1090 -24" fill="none" stroke="white" opacity=".46" stroke-width=".9"/>
+<g>
+<animateMotion dur="33s" begin="-0s" repeatCount="indefinite" rotate="auto" path="M-35 535 C250 310 610 476 1030 408 C1580 25 -1150 210 1090 -24"/>
+<path d="M-16 0 Q0 -13 16 0 Q3 12 -16 0" fill="url(#pink)" transform="scale(1.132) rotate(10.524)"/>
+</g>
+<g>
+<animateMotion dur="33s" begin="-5s" repeatCount="indefinite" rotate="auto" path="M-35 535 C250 310 610 476 1030 408 C1580 25 -1150 210 1090 -24"/>
+<path d="M-16 0 Q0 -13 16 0 Q3 12 -16 0" fill="url(#pink)" transform="scale(0.879) rotate(22.795)"/>
+</g>
+<g>
+<animateMotion dur="33s" begin="-10s" repeatCount="indefinite" rotate="auto" path="M-35 535 C250 310 610 476 1030 408 C1580 25 -1150 210 1090 -24"/>
+<path d="M-16 0 Q0 -13 16 0 Q3 12 -16 0" fill="url(#pink)" transform="scale(1.009) rotate(3.026)"/>
+</g>
+<g>
+<animateMotion dur="33s" begin="-15s" repeatCount="indefinite" rotate="auto" path="M-35 535 C250 310 610 476 1030 408 C1580 25 -1150 210 1090 -24"/>
+<path d="M-16 0 Q0 -13 16 0 Q3 12 -16 0" fill="url(#pink)" transform="scale(0.941) rotate(12.845)"/>
+</g>
+<g>
+<animateMotion dur="33s" begin="-20s" repeatCount="indefinite" rotate="auto" path="M-35 535 C250 310 610 476 1030 408 C1580 25 -1150 210 1090 -24"/>
+<path d="M-16 0 Q0 -13 16 0 Q3 12 -16 0" fill="url(#pink)" transform="scale(0.95) rotate(25.715)"/>
+</g>
+<g>
+<animateMotion dur="33s" begin="-25s" repeatCount="indefinite" rotate="auto" path="M-35 535 C250 310 610 476 1030 408 C1580 25 -1150 210 1090 -24"/>
+<path d="M-16 0 Q0 -13 16 0 Q3 12 -16 0" fill="url(#pink)" transform="scale(1.395) rotate(19.396)"/>
+</g>
+<g>
+<animateMotion dur="33s" begin="-30s" repeatCount="indefinite" rotate="auto" path="M-35 535 C250 310 610 476 1030 408 C1580 25 -1150 210 1090 -24"/>
+<path d="M-16 0 Q0 -13 16 0 Q3 12 -16 0" fill="url(#pink)" transform="scale(1.367) rotate(23.48)"/>
+</g>
+<path d="M-35 559 C250 310 610 476 1030 408 C1580 25 -1150 210 1090 10" fill="none" stroke="white" opacity=".46" stroke-width=".9"/>
+<g>
+<animateMotion dur="42s" begin="-3s" repeatCount="indefinite" rotate="auto" path="M-35 559 C250 310 610 476 1030 408 C1580 25 -1150 210 1090 10"/>
+<path d="M-16 0 Q0 -13 16 0 Q3 12 -16 0" fill="url(#pink)" transform="scale(0.461) rotate(5.408)"/>
+</g>
+<g>
+<animateMotion dur="42s" begin="-8s" repeatCount="indefinite" rotate="auto" path="M-35 559 C250 310 610 476 1030 408 C1580 25 -1150 210 1090 10"/>
+<path d="M-16 0 Q0 -13 16 0 Q3 12 -16 0" fill="url(#pink)" transform="scale(0.571) rotate(1.436)"/>
+</g>
+<g>
+<animateMotion dur="42s" begin="-13s" repeatCount="indefinite" rotate="auto" path="M-35 559 C250 310 610 476 1030 408 C1580 25 -1150 210 1090 10"/>
+<path d="M-16 0 Q0 -13 16 0 Q3 12 -16 0" fill="url(#pink)" transform="scale(0.731) rotate(14.986)"/>
+</g>
+<g>
+<animateMotion dur="42s" begin="-18s" repeatCount="indefinite" rotate="auto" path="M-35 559 C250 310 610 476 1030 408 C1580 25 -1150 210 1090 10"/>
+<path d="M-16 0 Q0 -13 16 0 Q3 12 -16 0" fill="url(#pink)" transform="scale(1.313) rotate(7.354)"/>
+</g>
+<g>
+<animateMotion dur="42s" begin="-23s" repeatCount="indefinite" rotate="auto" path="M-35 559 C250 310 610 476 1030 408 C1580 25 -1150 210 1090 10"/>
+<path d="M-16 0 Q0 -13 16 0 Q3 12 -16 0" fill="url(#pink)" transform="scale(0.728) rotate(29.553)"/>
+</g>
+<g>
+<animateMotion dur="42s" begin="-28s" repeatCount="indefinite" rotate="auto" path="M-35 559 C250 310 610 476 1030 408 C1580 25 -1150 210 1090 10"/>
+<path d="M-16 0 Q0 -13 16 0 Q3 12 -16 0" fill="url(#pink)" transform="scale(1.242) rotate(15.818)"/>
+</g>
+<g>
+<animateMotion dur="42s" begin="-33s" repeatCount="indefinite" rotate="auto" path="M-35 559 C250 310 610 476 1030 408 C1580 25 -1150 210 1090 10"/>
+<path d="M-16 0 Q0 -13 16 0 Q3 12 -16 0" fill="url(#pink)" transform="scale(0.46) rotate(2.138)"/>
+</g>
+<path d="M-35 583 C250 310 610 476 1030 408 C1580 25 -1150 210 1090 44" fill="none" stroke="white" opacity=".46" stroke-width=".9"/>
+<g>
+<animateMotion dur="51s" begin="-6s" repeatCount="indefinite" rotate="auto" path="M-35 583 C250 310 610 476 1030 408 C1580 25 -1150 210 1090 44"/>
+<path d="M-16 0 Q0 -13 16 0 Q3 12 -16 0" fill="url(#pink)" transform="scale(1.369) rotate(4.799)"/>
+</g>
+<g>
+<animateMotion dur="51s" begin="-11s" repeatCount="indefinite" rotate="auto" path="M-35 583 C250 310 610 476 1030 408 C1580 25 -1150 210 1090 44"/>
+<path d="M-16 0 Q0 -13 16 0 Q3 12 -16 0" fill="url(#pink)" transform="scale(0.871) rotate(25.014)"/>
+</g>
+<g>
+<animateMotion dur="51s" begin="-16s" repeatCount="indefinite" rotate="auto" path="M-35 583 C250 310 610 476 1030 408 C1580 25 -1150 210 1090 44"/>
+<path d="M-16 0 Q0 -13 16 0 Q3 12 -16 0" fill="url(#pink)" transform="scale(1.077) rotate(25.378)"/>
+</g>
+<g>
+<animateMotion dur="51s" begin="-21s" repeatCount="indefinite" rotate="auto" path="M-35 583 C250 310 610 476 1030 408 C1580 25 -1150 210 1090 44"/>
+<path d="M-16 0 Q0 -13 16 0 Q3 12 -16 0" fill="url(#pink)" transform="scale(1.4) rotate(27.265)"/>
+</g>
+<g>
+<animateMotion dur="51s" begin="-26s" repeatCount="indefinite" rotate="auto" path="M-35 583 C250 310 610 476 1030 408 C1580 25 -1150 210 1090 44"/>
+<path d="M-16 0 Q0 -13 16 0 Q3 12 -16 0" fill="url(#pink)" transform="scale(1.284) rotate(0.466)"/>
+</g>
+<g>
+<animateMotion dur="51s" begin="-31s" repeatCount="indefinite" rotate="auto" path="M-35 583 C250 310 610 476 1030 408 C1580 25 -1150 210 1090 44"/>
+<path d="M-16 0 Q0 -13 16 0 Q3 12 -16 0" fill="url(#pink)" transform="scale(1.243) rotate(13.986)"/>
+</g>
+<g>
+<animateMotion dur="51s" begin="-36s" repeatCount="indefinite" rotate="auto" path="M-35 583 C250 310 610 476 1030 408 C1580 25 -1150 210 1090 44"/>
+<path d="M-16 0 Q0 -13 16 0 Q3 12 -16 0" fill="url(#pink)" transform="scale(1.32) rotate(15.373)"/>
+</g>
+</svg>
